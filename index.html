@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Duskworks</title>
+<meta name="description" content="A small studio making quiet, self-contained apps. No accounts, no ads, no tracking.">
+<style>
+  :root{
+    --void:#0b0a0d; --void-deep:#060506; --panel:#141216; --panel-line:#28242a;
+    --bronze:#b9895c; --gold:#e2c07f; --ember:#c1543a; --moss:#7ea08a;
+    --parchment:#ece4d3; --parchment-dim:#a89e8f;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:radial-gradient(ellipse 120% 80% at 50% -10%, #201a17 0%, var(--void) 45%, var(--void-deep) 100%);
+    background-attachment:fixed;
+    color:var(--parchment);
+    font-family:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.65; min-height:100vh;
+  }
+  .wrap{ max-width:660px; margin:0 auto; padding:80px 20px 80px; }
+
+  header{ margin-bottom:52px; }
+  .mark{
+    font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:52px;
+    letter-spacing:.005em; margin:0 0 14px; line-height:1;
+    background:linear-gradient(180deg,var(--gold),var(--bronze));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .tagline{ font-size:16px; color:var(--parchment-dim); max-width:480px; margin:0; }
+
+  h2{
+    font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:13px;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--bronze);
+    margin:0 0 16px; font-family:'Inter',system-ui,sans-serif;
+  }
+
+  /* App shelf — one entry today, built to take more without redesign. */
+  .shelf{ display:flex; flex-direction:column; gap:12px; margin-bottom:52px; }
+  .app{
+    display:flex; align-items:center; gap:18px; text-decoration:none; border:0;
+    background:linear-gradient(180deg, var(--panel), #100e11);
+    border:1px solid var(--panel-line); border-radius:16px; padding:20px 22px;
+    transition:border-color .18s ease, transform .18s ease;
+  }
+  .app:hover{ border-color:var(--bronze); transform:translateY(-1px); }
+  .app-icon{
+    flex:0 0 auto; width:54px; height:54px; border-radius:13px;
+    background:radial-gradient(circle at 34% 30%, #4a3a26 0%, #2a2018 38%, #17120e 72%, #0d0a08 100%);
+    box-shadow:0 0 0 1px rgba(226,192,127,.18), inset 0 2px 8px rgba(255,222,170,.14);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .app-icon span{ font-family:'Cormorant Garamond',Georgia,serif; font-size:23px; color:var(--gold); }
+  .app-text h3{
+    font-family:'Cormorant Garamond',Georgia,serif; font-size:23px; font-weight:600;
+    color:var(--parchment); margin:0 0 3px;
+  }
+  .app-text p{ font-size:13.5px; color:var(--parchment-dim); margin:0; line-height:1.5; }
+
+  .soon{
+    border:1px dashed var(--panel-line); border-radius:16px; padding:18px 22px;
+    font-size:13.5px; color:var(--parchment-dim);
+  }
+
+  p.body{ color:var(--parchment-dim); margin:0 0 14px; }
+  a{ color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(226,192,127,.35); }
+  a:hover{ border-bottom-color:var(--gold); }
+  strong{ color:var(--parchment); font-weight:600; }
+
+  .principles{ display:grid; grid-template-columns:1fr 1fr; gap:22px 28px; margin:0 0 52px; }
+  .principle h4{
+    font-size:12px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--moss); margin:0 0 5px; font-weight:600;
+  }
+  .principle p{ font-size:13.5px; color:var(--parchment-dim); margin:0; line-height:1.55; }
+
+  footer{
+    padding-top:24px; border-top:1px solid var(--panel-line);
+    font-size:12.5px; color:var(--parchment-dim);
+  }
+  @media (max-width:520px){
+    .mark{ font-size:40px; } .wrap{ padding:52px 18px 60px; }
+    .principles{ grid-template-columns:1fr; gap:18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1 class="mark">Duskworks</h1>
+    <p class="tagline">A small studio making quiet, self-contained apps — the kind that do one
+    thing, ask nothing of you, and work with the network switched off.</p>
+  </header>
+
+  <h2>Apps</h2>
+  <div class="shelf">
+    <a class="app" href="./auralis/">
+      <div class="app-icon"><span>528</span></div>
+      <div class="app-text">
+        <h3>Auralis</h3>
+        <p>Bells, meditation tones, generative ambience and a visual bilateral pacer — every
+        sound synthesised live on your device.</p>
+      </div>
+    </a>
+    <div class="soon">More in time. Each one gets its own page here.</div>
+  </div>
+
+  <h2>How we build</h2>
+  <div class="principles">
+    <div class="principle">
+      <h4>No accounts</h4>
+      <p>Nothing to sign up for. You buy the app, you own the app.</p>
+    </div>
+    <div class="principle">
+      <h4>No tracking</h4>
+      <p>No analytics, no crash reporters, no advertising SDKs. Not configurable — simply absent.</p>
+    </div>
+    <div class="principle">
+      <h4>Works offline</h4>
+      <p>Where the app doesn't genuinely need the network, it doesn't touch it at all.</p>
+    </div>
+    <div class="principle">
+      <h4>Bought once</h4>
+      <p>One-time purchases. No subscriptions, no in-app upsells, no ads.</p>
+    </div>
+  </div>
+
+  <h2>Contact</h2>
+  <p class="body">Questions, bugs, or a feature you'd like to see:
+  <a href="mailto:hello@duskworks.app">hello@duskworks.app</a> — a person replies.</p>
+
+  <footer>
+    Duskworks &middot; <a href="./auralis/privacy.html">Auralis privacy policy</a>
+  </footer>
+
+</div>
+</body>
+</html>
