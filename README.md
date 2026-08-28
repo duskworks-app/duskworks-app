@@ -33,6 +33,8 @@ and shadow this folder.
 
 ## Setup notes
 
+- Repo: `duskworks-app/duskworks-app` (public). A project site serves at the root of its custom
+  domain, so no rename to `<org>.github.io` is needed.
 - Pages: **Settings → Pages → Deploy from a branch → `main` / `/ (root)`**, custom domain
   `duskworks.app`, **Enforce HTTPS** on.
 - DNS lives at Cloudflare. The four apex `A` records point at GitHub Pages; `www` is a `CNAME`
